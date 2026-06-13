@@ -1,0 +1,15 @@
+
+Relatório Trimestral de setores da empresa
+
+public class Departamento {
+    public static void main(String[] args) {
+
+        String[] departamento = {"TI", "RH", "Financeiro", "Marketing"};
+
+        for (int i = 0; i < 4; i++) {
+            for (int tri = 1; tri <= 4; tri++) {
+                System.out.println(departamento[i] + " - Trimestre " + tri);
+            }
+        }
+    }
+}
